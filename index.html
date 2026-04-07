@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+ <style>
+    .bg-dark-blue{ background-color: rgb(36, 36, 56);}
+    .bg-nav-blue{ background-color: #242f48;}
+
+    .accent-lime{ background-color: rgb(148, 239, 148);}
+
+    .card-blue{ background-color: #5c7cba;}
+    .card-purple{ background-color: #d89645;}
+    .card-orange{ background-color: #388e3c;}
+    .card-sky{ background-color: rgb(48, 146, 185);}
+    .card-pink{ background-color: rgb(175, 65, 83);}
+    .card-light-green{ background-color: #7cb342;}
+
+    .schedule-grid {
+        display: grid;
+        grid-template-columns: 50px repeat(5, 1fr);
+        gap: 2px
+    }
+ </style>
+</head>
+<body class="bg-dark-blue text-white font-sans overflow-hidden h-screen flex flex-col">
+
+    <div class="p-4 flex flex-col items-center">
+        <div class="text-gray-400 text-[10px] mb-3 uppercase tracking-wider">April 2026</div>
+        <div class="w-full flex justify-between items-center text-center">
+            <div class="text-gray-500 text-xl">‹</div>
+            <div class="flex flex-1 justify-around items-end">
+                <div class="flex flex-col"><span class="text-[9px] text-gray-500 uppercase">Mon</span><span class="text-sm">06</span></div>
+                <div class="flex flex-col items-center">
+                    <span class="text-[9px] text-gray-500 uppercase">Tue</span>
+                    <span class="accent-lime text-black w-7 h-7 rounded-full flex items-center justify-center text-xs font-bold mt-1">07</span>
+                </div>
+                <div class="flex flex-col"><span class="text-[9px] text-gray-500 uppercase">Wed</span><span class="text-sm">08</span></div>
+                <div class="flex flex-col"><span class="text-[9px] text-gray-500 uppercase">Thu</span><span class="text-sm">09</span></div>
+                <div class="flex flex-col"><span class="text-[9px] text-gray-500 uppercase">Fri</span><span class="text-sm">10</span></div>
+            </div>
+            <div class="text-gray-500 text-xl">›</div>
+        </div>
+    </div>
+
+    <div class="flex-1 overflow-y-auto border-t border-gray-800 pt-2 px-1">
+        <div class="schedule-grid">
+            
+            <div class="text-[9px] text-gray-500 text-right pr-2 pt-1">08:30</div>
+            <div class="card-blue p-1 rounded-sm text-[8px] h-12">Web Programming</div>
+            <div class="card-blue p-1 rounded-sm text-[8px] h-12">Web Programming</div>
+            <div class="card-blue p-1 rounded-sm text-[8px] h-12">Web Programming</div>
+            <div class="card-blue p-1 rounded-sm text-[8px] h-12">Web Programming</div>
+            <div class="card-blue p-1 rounded-sm text-[8px] h-12">Web Programming</div>
+
+            <div class="text-[9px] text-gray-500 text-right pr-2 pt-1">09:20</div>
+            <div class="card-blue p-1 rounded-sm text-[8px] h-12">Web Programming</div>
+            <div class="card-blue p-1 rounded-sm text-[8px] h-12">Web Programming</div>
+            <div class="card-blue p-1 rounded-sm text-[8px] h-12">Web Programming</div>
+            <div class="card-blue p-1 rounded-sm text-[8px] h-12">Web Programming</div>
+            <div class="card-blue p-1 rounded-sm text-[8px] h-12">Web Programming</div>
+
+            <div class="text-[9px] text-gray-500 text-right pr-2 h-4">10:05</div>
+            <div class="col-span-5 border-b border-gray-800/50"></div>
+
+            <div class="text-[9px] text-gray-500 text-right pr-2 pt-1">10:20</div>
+            <div class="card-purple p-1 rounded-sm text-[7px]">Social Study</div>
+            <div class="card-blue p-1 rounded-sm text-[8px]">Web Progr...</div>
+            <div class="card-orange p-1 rounded-sm text-[7px]">Foreign Lang</div>
+            <div class="card-sky p-1 rounded-sm text-[8px]">Category <br> 111</div>
+            <div class="card-light-green p-1 rounded-sm text-[8px]">Volunteer <br> 111</div>
+
+            <div class="text-[9px] text-gray-500 text-right pr-2 pt-1">11:10</div>
+            <div class="card-blue p-1 rounded-sm text-[8px]">Web Progr...</div>
+            <div class="card-blue p-1 rounded-sm text-[8px]">Web Progr...</div>
+            <div class="card-orange p-1 rounded-sm text-[7px]">Foreign Lang</div>
+            <div class="card-green p-1 rounded-sm text-[7px]">Physical Ed.</div>
+            <div class="card-light-green p-1 rounded-sm text-[8px]">Volunteer <br> 111</div>
+
+            <div class="h-8"></div><div class="col-span-5"></div>
+
+            <div class="text-[9px] text-gray-500 text-right pr-2 pt-1">14:35</div>
+            <div class="card-blue p-1 rounded-sm text-[8px] h-12">Web Progr...</div>
+            <div class="card-blue p-1 rounded-sm text-[8px] h-12">Web Progr...</div>
+            <div class="card-blue p-1 rounded-sm text-[8px] h-12">Web Progr...</div>
+            <div class="card-blue p-1 rounded-sm text-[8px] h-12">Web Progr...</div>
+            <div class="card-blue p-1 rounded-sm text-[8px] h-12">Web Progr...</div>
+
+        </div>
+    </div>
+
+    <div class="h-12 bg-nav-blue border-t border-gray-700 flex justify-around items-center">
+        <div class="w-6 h-6 bg-gray-500 rounded opacity-40"></div>
+        <div class="w-6 h-6 accent-lime rounded"></div>
+        <div class="w-6 h-6 bg-gray-500 rounded opacity-40"></div>
+        <div class="w-6 h-6 bg-gray-500 rounded opacity-40"></div>
+    </div>
+</body>
+</html>
